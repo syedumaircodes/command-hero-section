@@ -2,6 +2,8 @@
 
 A sleek, dark-themed hero section built with React, Tailwind CSS, TypeScript, and Vite. This component features a premium SaaS aesthetic, high-contrast typography, and dynamic gradient elements designed for maximum visual impact and fast loading times.
 
+![UI Showcase](./public/README.png)
+
 ## Live Preview & Aesthetics
 
 - Premium Dark UI: Designed with deep blacks, muted grays, and high-quality contrast.
